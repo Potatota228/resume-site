@@ -612,9 +612,8 @@ footer {
   line-height: 1;
   padding: 3px;
   border-radius: 50%;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+  display: inline-grid;
+  place-items: center;
   transition: background 0.15s ease, transform 0.15s ease;
 }
 
@@ -625,10 +624,20 @@ footer {
 }
 
 .easter-bird-img {
+  grid-area: 1 / 1;
   width: 60px;
   height: 60px;
   display: block;
   image-rendering: pixelated;
+}
+
+.easter-bird-curious,
+.easter-bird.is-curious .easter-bird-idle {
+  visibility: hidden;
+}
+
+.easter-bird.is-curious .easter-bird-curious {
+  visibility: visible;
 }
 
 .easter-bubble {

@@ -1,27 +1,22 @@
 document.addEventListener("DOMContentLoaded", () => {
   const bird = document.getElementById("easterBird");
   const bubble = document.getElementById("easterBubble");
-  const birdImg = document.getElementById("easterBirdImg");
   const yesBtn = document.getElementById("easterYes");
   const noBtn = document.getElementById("easterNo");
   if (!bird || !bubble) return;
-
-  // Пути берём от уже загруженной картинки — так работает и в корне, и в en/.
-  const BIRD_IDLE = birdImg ? birdImg.src : "projects/img/kakapo.png";
-  const BIRD_CURIOUS = BIRD_IDLE.replace("kakapo.png", "kakapo-curious.png");
 
   let hideTimer;
 
   function show() {
     clearTimeout(hideTimer);
     bubble.classList.add("visible");
-    if (birdImg) birdImg.src = BIRD_CURIOUS;
+    bird.classList.add("is-curious");
   }
 
   function scheduleHide() {
     hideTimer = setTimeout(() => {
       bubble.classList.remove("visible");
-      if (birdImg) birdImg.src = BIRD_IDLE;
+      bird.classList.remove("is-curious");
     }, 200);
   }
 
