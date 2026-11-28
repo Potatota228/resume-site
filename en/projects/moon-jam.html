@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L-1 and L-2 — Polina Dziuba</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="alternate" hreflang="ru" href="https://potatota228.github.io/resume-site/projects/moon-jam.html" />
+  <link rel="alternate" hreflang="en" href="https://potatota228.github.io/resume-site/en/projects/moon-jam.html" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="../index.html">Polina Dziuba</a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Resume</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../projects.html">Projects</a></li>
+        <li><a href="../../projects/moon-jam.html" class="lang-switch" hreflang="ru" lang="ru" title="Русская версия">RU</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="project-header">
+      <a class="back-link" href="../projects.html">← All projects</a>
+      <div class="project-header-grid">
+        <div class="carousel">
+          <div class="carousel-track" style="aspect-ratio: 2 / 1;">
+            <img class="active" src="../../projects/img/moon-jam-cover.webp" alt="L-2 on the Moon with Earth on the horizon">
+            <img src="../../projects/img/moon-jam-terminal.webp" alt="L-2’s communications terminal and station checklist">
+            <img src="../../projects/img/moon-jam-station.webp" alt="Interaction options at a lunar station">
+            <img src="../../projects/img/moon-jam-shadow.webp" alt="The rover losing charge in the shadow of a rock">
+          </div>
+          <button type="button" class="carousel-btn prev" aria-label="Previous screenshot">‹</button>
+          <button type="button" class="carousel-btn next" aria-label="Next screenshot">›</button>
+          <div class="carousel-dots">
+            <button type="button" class="active" aria-label="Screenshot 1"></button>
+            <button type="button" aria-label="Screenshot 2"></button>
+            <button type="button" aria-label="Screenshot 3"></button>
+            <button type="button" aria-label="Screenshot 4"></button>
+          </div>
+        </div>
+        <div class="project-header-content">
+          <span class="status done">6th of 50</span>
+          <h1>L-1 and L-2</h1>
+          <div class="tags"><span>Game jam</span><span>Game Dev</span><span>Godot / GDScript</span></div>
+          <div class="project-links">
+            <a href="https://myindie.net/games/game/l-1-i-l-2" target="_blank" rel="noopener">Game on MyIndie</a>
+            <a href="https://github.com/Potatota228/moon_jam" target="_blank" rel="noopener">Code on GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-body">
+      <h2>About the project</h2>
+      <p>
+        A narrative 3D game built for the Mission Moon game jam. You control L-2, a lunar rover sent to service stations
+        and recover their data. Messages from Earth and the recovered archives tell the story of the mission.
+        I developed the game with Polina Potapkova, and we placed sixth out of 50 entries.
+      </p>
+
+      <h2>Mechanics</h2>
+      <ul>
+        <li><strong>Route and battery management.</strong> The rover recharges in sunlight and drains in shadow.
+          The HUD previews the route and its estimated battery cost before you confirm the trip.</li>
+        <li><strong>Station maintenance.</strong> Tow stations into sunlight, clean solar panels, repair wiring,
+          and transfer power to download archives.</li>
+        <li><strong>Onboard terminal.</strong> Read messages from Earth, choose replies, and check mission tasks
+          and station data.</li>
+      </ul>
+
+      <h2>Technology</h2>
+      <p>Godot 4, GDScript, and navigation over 3D terrain.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      © <span id="year"></span> Polina Dziuba
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+  <script src="../../js/carousel.js"></script>
+
+</body>
+</html>

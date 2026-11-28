@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>«Л-1 и Л-2» — Полина Дзюба</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="alternate" hreflang="ru" href="https://potatota228.github.io/resume-site/projects/moon-jam.html" />
+  <link rel="alternate" hreflang="en" href="https://potatota228.github.io/resume-site/en/projects/moon-jam.html" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="../index.html">Полина Дзюба</a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Резюме</a></li>
+        <li><a href="../about.html">Обо мне</a></li>
+        <li><a href="../projects.html">Проекты</a></li>
+        <li><a href="../en/projects/moon-jam.html" class="lang-switch" hreflang="en" lang="en" title="English version">EN</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="project-header">
+      <a class="back-link" href="../projects.html">← Все проекты</a>
+      <div class="project-header-grid">
+        <div class="carousel">
+          <div class="carousel-track" style="aspect-ratio: 2 / 1;">
+            <img class="active" src="img/moon-jam-cover.webp" alt="Л-2 на поверхности Луны, на горизонте видна Земля">
+            <img src="img/moon-jam-terminal.webp" alt="Терминал связи Л-2 и список задач станции">
+            <img src="img/moon-jam-station.webp" alt="Доступные действия у лунной станции">
+            <img src="img/moon-jam-shadow.webp" alt="Луноход разряжается в тени скалы">
+          </div>
+          <button type="button" class="carousel-btn prev" aria-label="Предыдущий скриншот">‹</button>
+          <button type="button" class="carousel-btn next" aria-label="Следующий скриншот">›</button>
+          <div class="carousel-dots">
+            <button type="button" class="active" aria-label="Скриншот 1"></button>
+            <button type="button" aria-label="Скриншот 2"></button>
+            <button type="button" aria-label="Скриншот 3"></button>
+            <button type="button" aria-label="Скриншот 4"></button>
+          </div>
+        </div>
+        <div class="project-header-content">
+          <span class="status done">6-е место из 50</span>
+          <h1>«Л-1 и Л-2»</h1>
+          <div class="tags"><span>Геймджем</span><span>Game Dev</span><span>Godot / GDScript</span></div>
+          <div class="project-links">
+            <a href="https://myindie.net/games/game/l-1-i-l-2" target="_blank" rel="noopener">Игра на MyIndie</a>
+            <a href="https://github.com/Potatota228/moon_jam" target="_blank" rel="noopener">Код на GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-body">
+      <h2>О проекте</h2>
+      <p>
+        Сюжетная 3D-игра для геймджема «МИССИЯ ЛУНА». Игрок управляет луноходом Л-2,
+        который обслуживает станции и собирает с них данные. История миссии раскрывается
+        через переписку с Землёй и найденные архивы. Мы разработали игру вместе с Полиной Потапковой
+        и заняли 6-е место из 50.
+      </p>
+
+      <h2>Механики</h2>
+      <ul>
+        <li><strong>Маршрут и заряд.</strong> На свету луноход заряжается, в тени разряжается.
+          Перед поездкой интерфейс показывает маршрут и примерный расход заряда.</li>
+        <li><strong>Обслуживание станций.</strong> Игрок вытаскивает станции на свет, очищает
+          солнечные панели, восстанавливает провода и передаёт энергию, чтобы скачать архивы.</li>
+        <li><strong>Бортовой терминал.</strong> Через него можно читать сообщения с Земли,
+          выбирать ответы и сверяться с задачами и данными станций.</li>
+      </ul>
+
+      <h2>Технологии</h2>
+      <p>Godot 4, GDScript и навигация по трёхмерному рельефу.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      © <span id="year"></span> Полина Дзюба
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+  <script src="../js/carousel.js"></script>
+
+</body>
+</html>

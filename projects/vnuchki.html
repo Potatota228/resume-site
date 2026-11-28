@@ -26,14 +26,30 @@
     <div class="project-header">
       <a class="back-link" href="../projects.html">← Все проекты</a>
       <div class="project-header-grid">
-        <img class="project-photo" src="img/vnuchki.png" alt="Арт / скриншот игры «Внучки́»" style="aspect-ratio: 1307 / 924;">
+        <div class="carousel">
+          <div class="carousel-track" style="aspect-ratio: 1307 / 924;">
+            <img class="active" src="img/vnuchki-cover.webp" alt="Обложка игры «Внучки́»">
+            <img src="img/vnuchki-streak.webp" alt="Стрик 35 перед четвёртой волной">
+            <img src="img/vnuchki-wave.webp" alt="Третья волна и предмет для восстановления здоровья">
+            <img src="img/vnuchki-damage.webp" alt="Первая волна, у героини осталось два сердца">
+          </div>
+          <button type="button" class="carousel-btn prev" aria-label="Предыдущий скриншот">‹</button>
+          <button type="button" class="carousel-btn next" aria-label="Следующий скриншот">›</button>
+          <div class="carousel-dots">
+            <button type="button" class="active" aria-label="Скриншот 1"></button>
+            <button type="button" aria-label="Скриншот 2"></button>
+            <button type="button" aria-label="Скриншот 3"></button>
+            <button type="button" aria-label="Скриншот 4"></button>
+          </div>
+        </div>
         <div class="project-header-content">
       <span class="status progress">В разработке</span>
       <h1>Внучки́</h1>
       <div class="tags"><span>Game Dev</span><span>Godot / GDScript</span></div>
 
       <div class="project-links">
-        <!-- <a href="ЗАМЕНИТЬ-НА-ССЫЛКУ-НА-РЕПО" target="_blank" rel="noopener">Код на GitHub</a> -->
+        <a href="https://null-terrain.itch.io/vnuchki" target="_blank" rel="noopener">Игра на itch.io</a>
+        <a href="https://github.com/Potatota228/vnuchki" target="_blank" rel="noopener">Код на GitHub</a>
       </div>
         </div>
       </div>
@@ -106,6 +122,8 @@
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
+
+  <script src="../js/carousel.js"></script>
 
 </body>
 </html>

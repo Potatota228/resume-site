@@ -26,14 +26,30 @@
     <div class="project-header">
       <a class="back-link" href="../projects.html">← All projects</a>
       <div class="project-header-grid">
-        <img class="project-photo" src="../../projects/img/vnuchki.png" alt="Art / screenshot of the game Vnuchki" style="aspect-ratio: 1307 / 924;">
+        <div class="carousel">
+          <div class="carousel-track" style="aspect-ratio: 1307 / 924;">
+            <img class="active" src="../../projects/img/vnuchki-cover.webp" alt="Vnuchki cover art">
+            <img src="../../projects/img/vnuchki-streak.webp" alt="A 35-hit streak as the fourth wave approaches">
+            <img src="../../projects/img/vnuchki-wave.webp" alt="The third wave and a health pickup">
+            <img src="../../projects/img/vnuchki-damage.webp" alt="The first wave with two hearts remaining">
+          </div>
+          <button type="button" class="carousel-btn prev" aria-label="Previous screenshot">‹</button>
+          <button type="button" class="carousel-btn next" aria-label="Next screenshot">›</button>
+          <div class="carousel-dots">
+            <button type="button" class="active" aria-label="Screenshot 1"></button>
+            <button type="button" aria-label="Screenshot 2"></button>
+            <button type="button" aria-label="Screenshot 3"></button>
+            <button type="button" aria-label="Screenshot 4"></button>
+          </div>
+        </div>
         <div class="project-header-content">
       <span class="status progress">In development</span>
       <h1>Vnuchki</h1>
       <div class="tags"><span>Game Dev</span><span>Godot / GDScript</span></div>
 
       <div class="project-links">
-        <!-- <a href="ЗАМЕНИТЬ-НА-ССЫЛКУ-НА-РЕПО" target="_blank" rel="noopener">Code on GitHub</a> -->
+        <a href="https://null-terrain.itch.io/vnuchki" target="_blank" rel="noopener">Vnuchki on itch.io</a>
+        <a href="https://github.com/Potatota228/vnuchki" target="_blank" rel="noopener">Code on GitHub</a>
       </div>
         </div>
       </div>
@@ -108,6 +124,8 @@
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
+
+  <script src="../../js/carousel.js"></script>
 
 </body>
 </html>
